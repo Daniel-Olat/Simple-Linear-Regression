@@ -31,3 +31,8 @@ Open `simple_linear_regression.ipynb` and run all cells.
 ## Author
 
 Daniel Olat
+[GitHub](https://github.com/Daniel-Olat)
+
+## Acknowledgment
+
+This project was built using a repository by Salim Oyinlola as a guide: [SimpleLinearRegression](https://github.com/salimcodes/SimpleLinearRegression).
